@@ -1,4 +1,4 @@
-# Collabs Space
+# Collabsy Space
 
 Real-time developer collaboration platform — project spaces, real-time chat, Kanban boards,
 code-snippet sharing, and an activity feed. (mini Slack + Trello + GitHub Discussions)
